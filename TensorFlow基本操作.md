@@ -1,0 +1,1 @@
+1. tf.reduce_mean()操作
